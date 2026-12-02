@@ -16,6 +16,12 @@ The Aerospace Supply Chain Verification System tracks purchase orders through ap
 
 Legacy scenario label: June 2022; this is not a claim of a verified development date.
 
+## Proposed next-generation quality inspection workstation
+
+The planned extension introduces evidence-based component intake, AI-assisted visible defect screening, calibrated measurement comparison, certification evidence reconciliation and human-controlled non-conformance disposition. The current procurement prototype remains unchanged; these capabilities are not implemented or validated.
+
+[Quality inspection requirements, architecture, workflow and validation plan](docs/Quality-Inspection-Workstation.md)
+
 ## Project documents
 
 - [Business case](Business-Case.md) — why this project, options, beneficiaries and evaluation.
